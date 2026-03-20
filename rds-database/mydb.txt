@@ -1,0 +1,4 @@
+sudo mysql -u admin -p -h rds-endpoint
+create database mydb;
+use mydb;
+create table details(id int primary key auto_increment, name varchar(30), url varchar(100));
